@@ -1,0 +1,30 @@
+:root { --primary: #4f46e5; --primary-hover: #4338ca; --bg-color: #f8fafc; --card-bg: #ffffff; --text-main: #1e293b; --text-muted: #64748b; --border: #e2e8f0; --danger: #ef4444; --danger-hover: #dc2626; --success: #22c55e; --radius: 12px; }
+- {
+box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+body { background-color: var(--bg-color); color: var(--text-main); min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 2rem 1rem; }
+.container { width: 100%; max-width: 800px; }
+header { text-align: center; margin-bottom: 2rem; }
+header h1 { font-size: 2.25rem; color: var(--primary); margin-bottom: 0.5rem; }
+header p { color: var(--text-muted); }
+.tabs { display: flex; justify-content: center; gap: 1rem; margin-bottom: 1.5rem; }
+.tab-btn { background: var(--card-bg); border: 2px solid var(--border); padding: 0.75rem 1.5rem; font-size: 1rem; font-weight: 600; cursor: pointer; border-radius: var(--radius); color: var(--text-muted); transition: all 0.2s ease; }
+.tab-btn.active { background: var(--primary); border-color: var(--primary); color: white; box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2); }
+.app-section { display: none; background: var(--card-bg); padding: 2rem; border-radius: var(--radius); box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1); }
+.app-section.active { display: block; }
+.input-group { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.5rem; }
+input[type="text"], textarea { width: 100%; padding: 0.75rem 1rem; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; outline: none; transition: border-color 0.2s; }
+input[type="text"]:focus, textarea:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1); }
+textarea { resize: vertical; min-height: 100px; }
+.btn { background: var(--primary); color: white; border: none; padding: 0.75rem 1.5rem; font-size: 1rem; font-weight: 600; border-radius: 8px; cursor: pointer; transition: background 0.2s; align-self: flex-start; }
+.btn:hover { background: var(--primary-hover); }
+.list { list-style: none; display: flex; flex-direction: column; gap: 1rem; }
+.list-item { background: var(--bg-color); border: 1px solid var(--border); padding: 1rem; border-radius: 8px; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; transition: transform 0.2s; }
+.list-item:hover { transform: translateY(-2px); }
+.item-content h3 { font-size: 1.1rem; margin-bottom: 0.25rem; }
+.item-content p { color: var(--text-muted); font-size: 0.95rem; white-space: pre-wrap; }
+.todo-item { display: flex; align-items: center; gap: 1rem; }
+.todo-item span { flex-grow: 1; font-size: 1rem; }
+.todo-item.completed span { text-decoration: line-through; color: var(--text-muted); }
+.delete-btn { background: var(--danger); color: white; border: none; padding: 0.5rem 0.75rem; border-radius: 6px; cursor: pointer; font-size: 0.85rem; transition: background 0.2s; flex-shrink: 0; }
+.delete-btn:hover { background: var(--danger-hover); }
+checkbox { cursor: pointer; width: 1.2rem; height: 1.2rem; }
